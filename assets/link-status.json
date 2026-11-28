@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-11-27T14:57:53.571782+00:00",
+  "updated_at": "2026-11-28T14:07:16.334848+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -650,6 +650,222 @@
       "http": 200,
       "method": "HEAD",
       "checked_at": "2026-11-27T14:57:53.571782+00:00"
+    },
+    "https://leonardo.ai/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://license.korcham.net/": {
+      "status": "get_responded",
+      "http": 200,
+      "method": "GET",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://local.gosi.go.kr/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://m.mrblue.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://m.sports.naver.com/index": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://map.kakao.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://map.naver.com/": {
+      "status": "redirect_manual_review",
+      "http": 301,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://mlbpark.donga.com/mp/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://mobile.a-bly.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://mubi.com/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://mykorean.org/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://news.jtbc.co.kr/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://news.kbs.co.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://news.sbs.co.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://news.ycombinator.com/": {
+      "status": "get_responded",
+      "http": 200,
+      "method": "GET",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://notebook.google.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://novelpia.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://ohou.se/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://page.kakao.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://pann.nate.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://pawinhand.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://pluto.tv/": {
+      "status": "redirect_manual_review",
+      "http": 307,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://poe.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://quasarzone.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://quillbot.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://replit.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://ridibooks.com/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://rt.molit.go.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://runway.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://sdsaram.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://search.brave.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 429,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://seibro.or.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://series.naver.com/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://spainagain.net/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://stdict.korean.go.kr/main/main.do": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+    },
+    "https://suno.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-11-28T14:07:16.334848+00:00"
     }
   },
   "note": "HTTP response observations only; not proof of official ownership, safety, or continuous availability."
