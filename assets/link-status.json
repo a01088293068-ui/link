@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-01T23:44:38.273219+00:00",
+  "updated_at": "2026-12-03T04:52:59.996798+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -1514,6 +1514,222 @@
       "http": 200,
       "method": "HEAD",
       "checked_at": "2026-12-01T23:44:38.273219+00:00"
+    },
+    "https://www.klac.or.kr/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kleague.com/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kmooc.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kncolorado.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.knps.or.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kocw.net/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kofia.or.kr/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korail.com/": {
+      "status": "get_responded",
+      "http": 200,
+      "method": "GET",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korcham.net/nCham/Service/Main/appl/Main.asp": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korea.com.sg/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korea.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.koreabaseball.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.koreadaily.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.koreaherald.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korean.go.kr/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.korean.net/web/main/main": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.koreanoregon.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.koreapost.go.kr/kpost/index.do": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kosaf.go.kr/ko/main.do": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kosarang.net/g4/index.php": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kotra.or.kr/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.krivet.re.kr/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.krx.co.kr/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kspo.or.kr/": {
+      "status": "redirect_manual_review",
+      "http": 302,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kurly.com/main": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.kyomin.org/?ckattempt=1": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.law.go.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.lezhin.com/ko": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.lifelongedu.go.kr/": {
+      "status": "network_unverified",
+      "http": null,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.lotteon.com/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.mcomics.co.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.mcst.go.kr/": {
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.melon.com/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.millie.co.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.miricanvas.com/": {
+      "status": "redirect_manual_review",
+      "http": 307,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
+    },
+    "https://www.mk.co.kr/": {
+      "status": "head_responded",
+      "http": 200,
+      "method": "HEAD",
+      "checked_at": "2026-12-03T04:52:59.996798+00:00"
     }
   },
   "note": "HTTP response observations only; not proof of official ownership, safety, or continuous availability."
