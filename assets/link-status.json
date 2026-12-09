@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-08T16:35:46.217992+00:00",
+  "updated_at": "2026-12-09T18:52:22.725146+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -841,217 +841,217 @@
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://series.naver.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://spainagain.net/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://stdict.korean.go.kr/main/main.do": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://suno.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-28T14:07:16.334848+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://swisscows.com/": {
       "status": "redirect_manual_review",
       "http": 307,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://tapas.io/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://thaiholic.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://theqoo.net/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://topis.seoul.go.kr/": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://toptoon.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://turkeykorean.net/home/index.php": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://tv.apple.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://txbus.t-money.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://typecast.ai/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://unipass.customs.go.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://vimeo.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://vrew.ai/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://watch.plex.tv/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://watcha.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://web.humoruniv.com/main.html": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://webtoon.kakao.com/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "redirect_manual_review",
+      "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://wrtn.ai/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.0404.go.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.04uk.com/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.10000recipe.com/index.html": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.110.go.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.1365.go.kr/vols/main.do": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.29cm.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.82cook.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.academyinfo.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.adelaidefocus.com/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.airport.co.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "GET",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.airport.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.aladin.co.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.albamon.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-29T14:09:18.639650+00:00"
+      "checked_at": "2026-12-09T18:52:22.725146+00:00"
     },
     "https://www.applyhome.co.kr/": {
       "status": "head_responded",
