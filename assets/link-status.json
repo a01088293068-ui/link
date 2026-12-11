@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-10T20:47:35.967006+00:00",
+  "updated_at": "2026-12-11T21:53:44.277161+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -1273,217 +1273,217 @@
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-30T16:50:14.381131+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.eknews.net/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-11-30T16:50:14.381131+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.enuri.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-30T16:50:14.381131+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.epeople.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-11-30T16:50:14.381131+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.espn.com/": {
       "status": "head_responded",
       "http": 202,
       "method": "HEAD",
-      "checked_at": "2026-11-30T16:50:14.381131+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.etnews.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.eum.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.flashscore.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.fmkorea.com/": {
       "status": "http_manual_review",
       "http": 430,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.foodsafetykorea.go.kr/main.do": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.formula1.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.fotmob.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.francezone.com/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.fsc.go.kr/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.fss.or.kr/edu/main.jsp": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.g4k.go.kr/biz/main/main.do": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.gasengi.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.gmarket.co.kr/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.gojobs.go.kr/mainIndex.do": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.google.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.gov.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hanasia.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hani.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.haninsinmun.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hanintoday.com.br/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hankookilbo.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hankyung.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.heritage.go.kr/main/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.heydealer.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hf.go.kr/": {
       "status": "redirect_manual_review",
       "http": 301,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hikorea.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hira.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.historyexam.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hojuro.com.au/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hometax.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.hrdkorea.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-01T23:44:38.273219+00:00"
+      "checked_at": "2026-12-11T21:53:44.277161+00:00"
     },
     "https://www.humanrights.go.kr/": {
       "status": "head_responded",
