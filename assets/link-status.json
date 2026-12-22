@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-21T12:53:42.861335+00:00",
+  "updated_at": "2026-12-22T12:37:11.023751+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -1459,61 +1459,61 @@
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-11T21:53:44.277161+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.historyexam.go.kr/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "http_manual_review",
+      "http": 503,
       "method": "HEAD",
-      "checked_at": "2026-12-11T21:53:44.277161+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.hojuro.com.au/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-11T21:53:44.277161+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.hometax.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-11T21:53:44.277161+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.hrdkorea.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-11T21:53:44.277161+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.humanrights.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.hungaryej.com/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.ibk.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.ilovecambodia.co.kr/?ckattempt=1": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.imbank.co.kr/": {
-      "status": "redirect_manual_review",
-      "http": 302,
+      "status": "head_responded",
+      "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.klac.or.kr/": {
       "status": "head_responded",
@@ -1981,157 +1981,157 @@
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.incruit.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.index.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.indoweb.org/love/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.inflearn.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.instiz.net/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "head_blocked_or_unsupported",
+      "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.inven.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.ips.go.kr/": {
       "status": "redirect_manual_review",
       "http": 301,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.iros.go.kr/": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.joara.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.jobkorea.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.joongang.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.joyseattle.com/": {
-      "status": "head_responded",
+      "status": "get_responded",
       "http": 200,
-      "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "method": "GET",
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.jpnews.kr/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "skipped_invalid_or_nonpublic",
+      "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.juso.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.k-startup.go.kr/web/main/index.do": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kakaobank.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kbanknow.com/": {
       "status": "redirect_manual_review",
       "http": 301,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kbl.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kbs.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kbstar.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kca.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kci.go.kr/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kcmi.re.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kdb.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kdic.or.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.kebhana.com/": {
       "status": "head_responded",
