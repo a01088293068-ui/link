@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-22T12:37:11.023751+00:00",
+  "updated_at": "2026-12-23T12:14:04.712721+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
@@ -1516,160 +1516,160 @@
       "checked_at": "2026-12-22T12:37:11.023751+00:00"
     },
     "https://www.klac.or.kr/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "network_unverified",
+      "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kleague.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kmooc.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kncolorado.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.knps.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kocw.net/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kofia.or.kr/": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korail.com/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korcham.net/nCham/Service/Main/appl/Main.asp": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korea.com.sg/": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korea.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.koreabaseball.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.koreadaily.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.koreaherald.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korean.go.kr/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.korean.net/web/main/main": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.koreanoregon.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.koreapost.go.kr/kpost/index.do": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kosaf.go.kr/ko/main.do": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kosarang.net/g4/index.php": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kotra.or.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.krivet.re.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.krx.co.kr/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kspo.or.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kurly.com/main": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kyomin.org/?ckattempt=1": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.law.go.kr/": {
       "status": "skipped_invalid_or_nonpublic",
@@ -2137,61 +2137,61 @@
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.keco.or.kr/": {
       "status": "http_manual_review",
       "http": 406,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kedi.re.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kfa.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.khan.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-12T20:40:36.939359+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kice.re.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kif.re.kr/": {
-      "status": "skipped_invalid_or_nonpublic",
-      "http": null,
+      "status": "head_responded",
+      "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kinfa.or.kr/": {
       "status": "network_unverified",
       "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kipris.or.kr/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     },
     "https://www.kisa.or.kr/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-13T19:53:27.736433+00:00"
+      "checked_at": "2026-12-23T12:14:04.712721+00:00"
     }
   },
   "note": "HTTP response observations only; not proof of official ownership, safety, or continuous availability."
