@@ -1,133 +1,133 @@
 {
   "schema": 1,
   "total": 365,
-  "updated_at": "2026-12-24T12:22:47.886145+00:00",
+  "updated_at": "2026-12-25T12:07:09.930702+00:00",
   "results": {
     "https://www.saramin.co.kr/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "GET",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.sbs.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.schoolinfo.go.kr/Main.do": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.sedaily.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.slrclub.com/": {
-      "status": "network_unverified",
-      "http": null,
+      "status": "head_responded",
+      "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.sofascore.com/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.sports.or.kr/sports/main/main.do": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.ssg.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.startpage.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.tappytoon.com/": {
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.teamblind.com/kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.teps.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.tmapmobility.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.tmoney.co.kr/": {
-      "status": "head_responded",
-      "http": 200,
+      "status": "network_unverified",
+      "http": null,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.todayhumor.co.kr/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.toomics.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.topdigital.com.au/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.topik.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.tossbank.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.tving.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.uaekorean.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.uefa.com/": {
       "status": "head_responded",
@@ -1891,91 +1891,91 @@
       "status": "redirect_manual_review",
       "http": 302,
       "method": "HEAD",
-      "checked_at": "2026-12-14T22:24:28.800099+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.perplexity.ai/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-14T22:24:28.800099+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.ppomppu.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-14T22:24:28.800099+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.pqi.or.kr/": {
       "status": "redirect_manual_review",
       "http": 301,
       "method": "HEAD",
-      "checked_at": "2026-12-14T22:24:28.800099+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.primevideo.com/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-14T22:24:28.800099+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.q-net.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-04T05:52:15.178092+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.qldvision.com.au/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-04T05:52:15.178092+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.qtoon.co.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-04T05:52:15.178092+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.qwant.com/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-04T05:52:15.178092+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.reddit.com/": {
       "status": "head_blocked_or_unsupported",
       "http": 403,
       "method": "HEAD",
-      "checked_at": "2026-12-04T05:52:15.178092+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.riss.kr/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.safedriving.or.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.safekorea.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.safemap.go.kr/": {
       "status": "get_responded",
       "http": 200,
       "method": "GET",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.safetyreport.go.kr/": {
       "status": "head_responded",
       "http": 200,
       "method": "HEAD",
-      "checked_at": "2026-12-05T14:15:11.080829+00:00"
+      "checked_at": "2026-12-25T12:07:09.930702+00:00"
     },
     "https://www.imbc.com/": {
       "status": "head_responded",
